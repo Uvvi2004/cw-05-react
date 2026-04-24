@@ -1,7 +1,18 @@
 import React, { Component } from 'react';
+import 'bootstrap/dist/css/bootstrap.min.css';
 import './App.css';
 import HelloWorld from './components/HelloWorld';
 import Counter from './components/Counter';
+import FilteredList from './components/FilteredList';
+
+const produce = [
+    { name: "Apple", type: "Fruit" },
+    { name: "Banana", type: "Fruit" },
+    { name: "Carrot", type: "Vegetable" },
+    { name: "Broccoli", type: "Vegetable" },
+    { name: "Orange", type: "Fruit" },
+    { name: "Spinach", type: "Vegetable" }
+];
 
 class App extends Component {
     render() {
@@ -9,6 +20,7 @@ class App extends Component {
             <div className="App">
                 <HelloWorld />
                 <Counter />
+                <FilteredList items={produce} />
             </div>
         );
     }
